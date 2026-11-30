@@ -1,4 +1,4 @@
-export const VERSION='0.2.0'; export const CATEGORIES=['Kameras','Objektive','Filter','Licht','Audio','Speicher','Akkus','Zubehör'];export const TILE_IDS=['equipment','calculators','projects','ideas','moodboards','favorites'];export const CALC_IDS=['exposure','nd','shutter','framerate','storage'];
+export const VERSION='0.2.1'; export const CATEGORIES=['Kameras','Objektive','Filter','Licht','Audio','Speicher','Akkus','Zubehör'];export const TILE_IDS=['equipment','calculators','projects','ideas','moodboards','favorites'];export const CALC_IDS=['exposure','nd','shutter','framerate','storage'];
 export const defaults=()=>({schema:1,settings:{theme:'system',tiles:[...TILE_IDS],favorites:['exposure','nd','shutter']},equipment:[],projects:[],presets:[]});
 export const uid=()=>crypto.randomUUID();
 const obj=v=>v&&typeof v==='object'&&!Array.isArray(v);const str=v=>typeof v==='string';const arr=v=>Array.isArray(v);const hasUniqueIds=a=>arr(a)&&a.every(x=>obj(x)&&str(x.id)&&x.id.length>0)&&new Set(a.map(x=>x.id)).size===a.length;const strings=a=>arr(a)&&a.every(str);const image=v=>str(v)&&(v===''||/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v));

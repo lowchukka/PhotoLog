@@ -1,4 +1,4 @@
-const VERSION='0.2.0';
+const VERSION='0.2.1';
 const CACHE='photolog-shell-'+VERSION;
 const ASSETS=['index.html','manifest.webmanifest','styles.css','app.js','calculations.js','db.js','icons.js','icon-192.png','icon-512.png','log-core.js','update-manager.js'];
 const url=f=>new URL(f,self.registration.scope).href;
