@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "files": {
+    "index.html": "7d9482ce98b0a35ea17aec7149a1ba5d95aa0768a1e1b84458f00bef8fadab67",
+    "manifest.webmanifest": "91a7ccfeb149fbb17b1568081b5923a27810a54dabb13101f4948cedfa73d272",
+    "styles.css": "5c5411d8eea6a96c948c0b5bfc6c2931c9b9709d51239ebc18b285a96d7b1ca8",
+    "app.js": "fd88696024b309e9b7a5455a36514061b27eeb5f166d01e929065da0681a75d7",
+    "calculations.js": "5797fc14481561aaba4108b9240d785a699e474c4d7eaaa1966ace591cc86c67",
+    "db.js": "dec5b769d54ea5f65bfc94e35be659682af64a7ef9da6e81f3e949c4f001a99f",
+    "icons.js": "3b8f98e9454983df31db64d0f91447ae813d9825dd656550296a4c455835068b",
+    "icon-192.png": "e33c7f1075dc797c7c34d49e883565dad7b9d0b976a39f1da846e2a1c59c0bd5",
+    "icon-512.png": "f0ac47a64e6d4a89168a7970aa32b2f0e4c79461a568c882b0d9f9b10daa2371",
+    "log-core.js": "2eb84630fbfc7a19b0b49b35724b83559e87c1d1df07c6c09802fc81407402df",
+    "update-manager.js": "3b38e1b85e5d757af064fc785e78461a1bd2f1792ac50f9321e59e768866a61f",
+    "sw.js": "bdb5877e7c353d4979aaf8610f35fdcd0a95bbebb2ae60f0bfa51b8f6d665f02"
+  }
+}
