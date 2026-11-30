@@ -1,28 +1,26 @@
-# PhotoLog – Übergabe v0.1.0
-Datum: 30.11.2026. Status: erste Entwicklungsversion, nicht abgenommen/freigegeben. Keine vorherige App-Version.
+# PhotoLog – Übergabe v0.1.1
+Datum: 30.11.2026. Entwicklungsversion, nicht stabil/freigegeben.
 
-## Quellen und Versionen
-- Aktuelle Version: v0.1.0; vorgesehenes Archiv `PhotoLog_v0.1.0.zip`. Drive-Ordner: https://drive.google.com/drive/folders/1LQbELMVA7fWHwXEOETwiAW43fKYdIdCD. Nach Upload separat verifizieren; Upload-Quittung ist außerhalb des unveränderlichen ZIP zu führen.
-- Historischer Projektstart: `PhotoLog_Projektstart_2026-11-30.zip`, enthält ursprüngliche Merkdatei v0.2 und ältere Übergabe. Vollständig gelesen. Neuere Nutzerentscheidungen ersetzen alte Design-/GitHub-Vorgaben.
-- GitHub: manuell durch Nutzer, URL, Branch/Commit und Deployment noch nicht bekannt/verifiziert. Keine direkte Integration nötig.
-- Zuletzt getestet: 7/7 Unit-Testgruppen in v0.1.0. Browser-Integration durch Umgebungsrichtlinie blockiert, praktische Geräteprüfung offen. Zuletzt freigegeben: keine.
+## Versionsstand und Quellen
+- v0.1.0 ist erste Entwicklungsversion. Nutzer meldete beim Aufruf von GitHub Pages unformatierten Splashscreen; App startet nicht. Screenshot zeigt lowchukka.github.io; Pages-Einstellungen main/root und HTTPS aktiv. Tatsächlicher Repository-Inhalt, Commit und Live-URL nicht verifiziert. Ursache plausibel fehlende/falsch abgelegte CSS-/JS-Ressourcen, nicht bewiesen.
+- v0.1.1 behebt wahrscheinliche Ursache mittels flacher ZIP-Struktur (24 sichtbare Dateien, keine Unterordner, keine versteckten Pflichtdateien). Alle HTML-/Manifest-/SW-/Testpfade angepasst; Cache-Version erhöht; Ladehinweis hinzugefügt. Keine Funktionsentfernung, kein Wechsel der Origin oder des DB-Namens, Schema 1 und Backupformat unverändert. Vorversion auf Drive vollständig eingelesen, Prüfsumme d4ef10b0a2407d948fe64733bed197d4295d82566c316a2f8bbb99bc0a350e03.
+- Drive: https://drive.google.com/drive/folders/1LQbELMVA7fWHwXEOETwiAW43fKYdIdCD; neues Archiv PhotoLog_v0.1.1.zip. Upload-Nachweis separat aktualisieren; historisches v0.1.0 und Projektstartarchiv nicht überschreiben.
+- Letzte getestete Version: v0.1.1 technisch 7/7 Unit-Tests, Syntax, Pfade und Icons bestanden. Browsernavigation erneut ERR_BLOCKED_BY_ADMINISTRATOR; tatsächliche UI, Offline, Datenhaltung und iOS-Abnahme nicht geprüft. v0.1.0 Startabnahme fehlgeschlagen; keine freigegebene Version.
 
-## Implementiert
-- Statische responsive PWA, HTML/CSS/ES Modules, keine externen Abhängigkeiten. Graphit/Bronze, Light/Dark/System, Splash/Icon, persistente Kachelanordnung (Pfeile, Desktop Drag-and-drop), Navigation.
-- Equipment CRUD/Suche, lokale komprimierte Fotos, kategoriespezifische Freitextfelder.
-- Belichtung/EV100, ND, Shutter Angle, Framerate, Speicher, Favoriten/Presets.
-- Projekt CRUD, Ideen, Moodboard-Bilder, Shotlist mit Status, Equipment-Zuordnung.
-- IndexedDB Schema 1, Service Worker, manuelles verschlüsseltes Backup und Wiederherstellung, explizite Datenlöschung.
-- Projektdateien im Archiv: README, CHANGELOG, HANDOVER und docs/PROJEKTMERKDATEI, PROJEKTSTATUS, REQUIREMENTS, ARCHITECTURE, DECISIONS, ROADMAP, KNOWN_ISSUES, ACCEPTANCE. Tests unter tests/.
+## Implementierter Umfang
+- Statische responsive PWA, HTML/CSS/ES Modules, keine externen Laufzeitabhängigkeiten; Graphit/Bronze, Light/Dark/System, Splash/Icon, Navigation, Kachelanordnung (Pfeile/desktop Drag-and-drop).
+- Equipment CRUD/Suche, lokale komprimierte Fotos, Freitextprofile; Belichtung/EV100, ND, Shutter Angle, Framerate, Speicher, Favoriten/Presets; Projekt CRUD, Ideen, Moodboard-Bilder, Shotlist, Equipment-Zuordnung.
+- IndexedDB photolog-local-v1, Schema 1, Service Worker, passwortverschlüsselter Backup-Export/Import und lokale Löschung. Keine zusätzlichen Datenübertragungen oder Datenbankverschlüsselung. Schutzgrenzen: gleiche Origin anderer Pages-Apps, Gerät, Browser, Hosting und Updates.
+- Dokumentation: alle 10 Projektdateien und README direkt im ZIP-Stamm, Browser- und Unit-Tests ebenfalls dort.
 
 ## Verbindliche Entscheidungen
-TimeLog nur unverbindliche Vorlage; alle UI-Details anpassbar; TimeLog unverändert. Code öffentlich zulässig, persönliche Daten privat, keine automatische Datenübertragung/Tracking/Analytics/Werbung; getrennte Entwicklungs- und Nutzerdatenbackups. GitHub manuell mit vollständigem ZIP und SemVer; jede Version mit identischem Drive-Archiv und verifiziertem Upload; keine historischen Archive überschreiben. Keine unbelegten Annahmen zu GitHub. Lokale DB nicht zusätzlich verschlüsselt, Origin-/Geräte-/Hostrisiken dokumentieren. Konkreter v0.1.0-Umfang zur Entwicklung akzeptiert; keine stabile Freigabe.
+TimeLog nur unverbindliche Vorlage, jederzeit anpassbar und unverändert. Code öffentlich zulässig, persönliche Daten privat, keine automatische Datenübertragung/Tracking/Analytics/Werbung; getrennte Entwicklungs-/Nutzerdatenbackups. GitHub manuell, vollständige flache ZIP-Archive, SemVer, identischer Drive-Upload und Verifikation, Historie erhalten, Status/Übergabe auch zwischen Versionen sichern. Keine GitHub-Annahmen. Keine stabile Version ohne ausdrückliche Nutzerfreigabe.
 
-## Offene Arbeiten und nächste Schritte
-1. Nutzer entpackt vollständiges ZIP in eigenes Repository, committet und aktiviert GitHub Pages; tatsächliche URL/Commit melden. Vor realen Nutzerdaten Abnahme mit Testdaten; Origin-Risiko beachten.
-2. Praktische Checkliste aus docs/ACCEPTANCE.md durchführen. Browser-Test ggf. in erlaubter lokaler Umgebung ausführen; iOS offline, Update, Datenpersistenz, Backup und UI prüfen. Teststatus tatsächlich dokumentieren.
-3. Fehler und Änderungswünsche priorisieren und neue eindeutige Version erstellen. Keine Änderungen unter derselben Version. Erst nach ausdrücklicher Nutzerfreigabe als stabil kennzeichnen.
-4. Weitere Roadmap nur als Entwurf. Nächste Features nach Abnahme entscheiden.
+## Nächste Schritte
+1. Nutzer entpackt v0.1.1, lädt sämtliche 24 Dateien direkt ins vorhandene Repository hoch und committet. Keine Unterordner erforderlich. Alte PhotoLog-Unterordner src, icons, docs, tests erst nach erfolgreichem Start optional löschen, sofern nur alte PhotoLog-Dateien enthalten. Keine fremden Dateien oder lokalen Nutzerdaten löschen. Pages-URL unverändert lassen.
+2. Nach erfolgreichem Pages-Deployment Safari-URL öffnen, ggf. neu laden und Dashboard-Start prüfen. Falls weiterhin Splash, Screenshot und Repository-Dateiliste erfragen. GitHub-Stand dokumentieren, keine direkte Integration.
+3. Praktische Abnahme gemäß ACCEPTANCE.md mit Testdaten. Ergebnisse dokumentieren, Korrekturen nur unter neuer Version. Keine weiteren Feature-Änderungen vor Startprüfung.
+4. Weitere Roadmap ist Entwurf. Nach Abnahme gemeinsam priorisieren.
 
-## Start im neuen Chat
-Lies diese Übergabe, den Projektstatus und das vollständige letzte ZIP aus Drive, einschließlich aller Dokumentation und Quellcode. Vergleiche bekannte GitHub-Version und Nutzerentscheidungen; dokumentiere fehlende Nachweise. Setze am dokumentierten Entwicklungsstand fort und erhalte bestehende Funktionen und Daten. Kein Rückgriff auf einen einzelnen Chat als alleinige Quelle.
+## Chatwechsel
+HANDOVER und PROJEKTSTATUS auf Drive sowie das neueste vollständige Archiv lesen, sämtliche Entscheidungen und tatsächlichen Testergebnisse prüfen; auf diesem Stand weiterarbeiten. Bei unvollständigem GitHub- oder Quellenstand Abweichungen offenlegen. Kein einzelner Chat als alleinige Quelle.

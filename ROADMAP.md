@@ -1,5 +1,6 @@
 # Roadmap (Entwurf)
 - v0.1.0 Initial Foundation – erste Entwicklungsversion; praktische Abnahme/Korrekturen zuerst.
+- v0.1.1 Flat Deployment – Startkorrektur, flaches ZIP, erneute Abnahme.
 - v0.2.0 Equipment Advanced – strukturierte Geräteprofile, Kompatibilität, Sets und Packlisten.
 - v0.3.0 Optical Calculator – DOF, Hyperfokal, Crop, FOV, Sensorprofile.
 - v0.4.0 Creative Workspace – erweiterte Ideensammlung, Moodboards, Storyboards.

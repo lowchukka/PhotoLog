@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import * as c from '../src/calculations.js';import {defaults,validate,backup,restore} from '../src/db.js';
+import test from 'node:test';import assert from 'node:assert/strict';import * as c from './calculations.js';import {defaults,validate,backup,restore} from './db.js';
 test('Shutter Angle 25/180, 50/180, 360°, invalid',()=>{assert.equal(c.shutter(25,180),.02);assert.equal(c.shutter(50,180),.01);assert.equal(c.shutter(24,360),1/24);assert.throws(()=>c.shutter(0,180));assert.throws(()=>c.shutter(25,361));assert.throws(()=>c.shutter(25,0))});
 test('ND factor and invalid',()=>{assert.deepEqual(c.nd(1/125,3),{factor:8,time:8/125});assert.equal(c.nd(1,0).time,1);assert.throws(()=>c.nd(1,-1));assert.throws(()=>c.nd(0,6))});
 test('EV100 inverse calculations',()=>{const a={aperture:4,iso:200,time:1/64,ev:9};assert.equal(c.exposure({...a,solve:'ev'}),9);for(const k of ['aperture','iso','time'])assert.equal(c.exposure({...a,solve:k}),a[k]);assert.equal(c.exposure({aperture:1,iso:100,time:2,solve:'ev'}),-1);assert.throws(()=>c.exposure({...a,aperture:0,solve:'ev'}))});

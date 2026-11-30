@@ -1,7 +1,7 @@
 # Projektstatus – 30.11.2026
-- App: PhotoLog | Entwicklungsversion: v0.1.0 | Status: zur praktischen Abnahme bereit, keine stabile Freigabe.
-- GitHub: Repository-URL, Branch/Commit und Pages-URL nicht verifiziert; Nutzer übernimmt Übertragung und Commit.
-- Drive: https://drive.google.com/drive/folders/1LQbELMVA7fWHwXEOETwiAW43fKYdIdCD; Initialarchiv `PhotoLog_Projektstart_2026-11-30.zip` und frühere HANDOVER.md gelesen. Neues Archiv `PhotoLog_v0.1.0.zip`; Upload-Nachweis wird separat im Drive-Ordner geführt (kann nicht vor ZIP-Erstellung in dasselbe Archiv aufgenommen werden).
-- Vorherige App-Version: keine. Zuletzt freigegeben: keine. Automatisierte Unit-Tests: 7/7 bestanden. Browser-Integration: nicht ausgeführt, Browsernavigation blockiert. iOS-/Safari-Abnahme: ausstehend.
-- Implementiert: Dashboard, Themes, Splash/Icon, Navigation, Equipment CRUD/Suche/Bilder, fünf Rechner, Favoriten/Presets, Projekte/Ideen/Moodboards/Shotlist/Equipment-Zuordnung, IndexedDB, Service Worker, verschlüsselter Backup-Export/Import, lokale Löschung.
-- Nächste Schritte: GitHub-Pages bereitstellen, praktische Abnahme mit Testdaten, Feedback dokumentieren und Korrekturen in neuer Version. Keine TimeLog-Dateien verändert.
+- App: PhotoLog | Entwicklungsversion v0.1.1 | Korrekturversion zur praktischen Abnahme; keine stabile Freigabe.
+- v0.1.0: 7/7 Unit-Tests bestanden, Startabnahme auf iPhone fehlgeschlagen (unformatierter Splash; Nutzerscreenshot). GitHub Pages laut Screenshot aktiv aus main/root. Repository-/Commit-Stand nicht direkt geprüft; vermutete URL https://lowchukka.github.io/PhotoLog/ konnte nicht abgerufen werden. GitHub-Übertragung und Commit manuell durch Nutzer.
+- v0.1.1: 24 Dateien ohne Unterordner, korrigierte relative Pfade, neuer Service-Worker-Cache, Ladehinweis. Funktionsumfang und lokales Datenmodell gegenüber v0.1.0 erhalten. Keine bestätigte Ursache im tatsächlichen Repository.
+- Technische Tests: 7/7 Unit-Tests bestanden, Syntax und vollständige Ressourcenpfade bestanden; Browsernavigation erneut durch Umgebungsrichtlinie blockiert. Praktische Start-, Offline- und Datenpersistenzprüfung ausstehend.
+- Drive-Ordner: https://drive.google.com/drive/folders/1LQbELMVA7fWHwXEOETwiAW43fKYdIdCD. Vorversion aus Drive vollständig eingelesen (SHA-256 d4ef10b0a2407d948fe64733bed197d4295d82566c316a2f8bbb99bc0a350e03). Neues Archiv PhotoLog_v0.1.1.zip; Upload-Nachweis separat.
+- Nächste Schritte: alle entpackten Dateien direkt in Repository-Stamm hochladen, Commit v0.1.1, Pages-Deployment und Dashboard prüfen, danach praktische Abnahme. Alte PhotoLog-Unterordner erst nach erfolgreichem Start optional entfernen. Kein Löschen lokaler Browserdaten, Testdaten verwenden. TimeLog unverändert.
