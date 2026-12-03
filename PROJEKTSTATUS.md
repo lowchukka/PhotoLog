@@ -1,7 +1,0 @@
-# Projektstatus – 30.11.2026
-- App: PhotoLog | Entwicklungsversion v0.1.1 | Korrekturversion zur praktischen Abnahme; keine stabile Freigabe.
-- v0.1.0: 7/7 Unit-Tests bestanden, Startabnahme auf iPhone fehlgeschlagen (unformatierter Splash; Nutzerscreenshot). GitHub Pages laut Screenshot aktiv aus main/root. Repository-/Commit-Stand nicht direkt geprüft; vermutete URL https://lowchukka.github.io/PhotoLog/ konnte nicht abgerufen werden. GitHub-Übertragung und Commit manuell durch Nutzer.
-- v0.1.1: 24 Dateien ohne Unterordner, korrigierte relative Pfade, neuer Service-Worker-Cache, Ladehinweis. Funktionsumfang und lokales Datenmodell gegenüber v0.1.0 erhalten. Keine bestätigte Ursache im tatsächlichen Repository.
-- Technische Tests: 7/7 Unit-Tests bestanden, Syntax und vollständige Ressourcenpfade bestanden; Browsernavigation erneut durch Umgebungsrichtlinie blockiert. Praktische Start-, Offline- und Datenpersistenzprüfung ausstehend.
-- Drive-Ordner: https://drive.google.com/drive/folders/1LQbELMVA7fWHwXEOETwiAW43fKYdIdCD. Vorversion aus Drive vollständig eingelesen (SHA-256 d4ef10b0a2407d948fe64733bed197d4295d82566c316a2f8bbb99bc0a350e03). Neues Archiv PhotoLog_v0.1.1.zip; Upload-Nachweis separat.
-- Nächste Schritte: alle entpackten Dateien direkt in Repository-Stamm hochladen, Commit v0.1.1, Pages-Deployment und Dashboard prüfen, danach praktische Abnahme. Alte PhotoLog-Unterordner erst nach erfolgreichem Start optional entfernen. Kein Löschen lokaler Browserdaten, Testdaten verwenden. TimeLog unverändert.
